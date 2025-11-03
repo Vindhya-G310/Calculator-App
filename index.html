@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculator app level 1</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <img src="./assets/wsa-logo.svg" alt="" />
+      <section class="calculator-section-container">
+        <h1>CALCULATOR</h1>
+
+        <!-- background circle -->
+        <div class="bg-circle">
+          <!-- main calculator -->
+          <div class="container">
+            <!-- for display-->
+            <div class="display">
+              <input type="text" id="input" class="secondary-input" disabled />
+              <input type="text" id="screen" class="primary-input" disabled />
+            </div>
+
+            <!-- row 1 -->
+            <div class="row row-first">
+              <button class="btn btn-primary" onclick="backspace()">
+                <img
+                  src="./assets/delete.svg"
+                  alt="delete"
+                  width="40px"
+                  height="40px"
+                />
+              </button>
+              <button
+                class="btn-primary btn-class"
+                id="ce"
+                onclick=" clearExpression()"
+              >
+                CE
+              </button>
+              <button class="btn btn-primary" id="ac">AC</button>
+            </div>
+            <!-- row 2 -->
+            <div class="row">
+              <button class="btn">(</button>
+              <button class="btn">)</button>
+              <button class="btn">^</button>
+              <button class="btn operator">+/-</button>
+              <button class="btn operator">√</button>
+            </div>
+            <!-- row 3 -->
+            <div class="row">
+              <button class="btn">7</button>
+              <button class="btn">8</button>
+              <button class="btn">9</button>
+              <button class="btn operator">÷</button>
+              <button
+                class="btn-class operator"
+                onclick="calculatePercentage()"
+              >
+                %
+              </button>
+            </div>
+            <!-- row 4 -->
+            <div class="row">
+              <button class="btn">4</button>
+              <button class="btn">5</button>
+              <button class="btn">6</button>
+              <button class="btn operator">×</button>
+              <button class="btn-class operator" onclick=" inverse()">
+                1/×
+              </button>
+            </div>
+            <!-- row 5 -->
+            <div class="row">
+              <button class="btn">1</button>
+              <button class="btn">2</button>
+              <button class="btn">3</button>
+              <button class="btn operator">+</button>
+              <button class="btn-class btn-equal" onclick="getresults()">
+                =
+              </button>
+            </div>
+            <!-- row 6 -->
+            <div class="row">
+              <button class="btn btn-expanded">0</button>
+              <button class="btn">.</button>
+              <button class="btn operator">-</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+      <p class="copyright-text">&copy;2025WSA,All Rights Reserved</p>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
